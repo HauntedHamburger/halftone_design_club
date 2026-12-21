@@ -1,0 +1,29 @@
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+
+# Local editor, agent, review and backup files.
+.agents/
+.claude/
+.codex/
+.cursor/
+.devin/
+.gemini/
+.impeccable/
+.kiro/
+.opencode/
+.taste-skill/
+skills-lock.json
+
+# Assets from earlier design explorations, unused by the current site.
+credits.html
+assets/img/
+assets/fonts/*-title.ttf
+!assets/fonts/unifrakturcook-title.ttf
+assets/fonts/licenses/*-OFL.txt
+!assets/fonts/licenses/unifrakturcook-OFL.txt
+!assets/fonts/licenses/spacegrotesk-OFL.txt

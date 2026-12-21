@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Halftone. — New Orleans Design Club</title>
+  <meta name="description" content="A free design club in New Orleans. Meet local designers, experiment across print, digital and code, and share work in progress.">
+  <meta name="theme-color" content="#f2f2ed">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Halftone. — New Orleans Design Club">
+  <meta property="og:description" content="Print, digital, code. A design club for New Orleans.">
+  <meta property="og:image" content="share.jpg">
+  <meta property="og:image:alt" content="Halftone. set in sharp blackletter on an off-white ground">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23151513'/%3E%3Ctext x='12' y='49' font-family='serif' font-size='51' font-weight='bold' fill='%23f2f2ed'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/unifrakturcook-title.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/space-grotesk-body-0.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <style>
+    :root {
+      --paper: #f2f2ed;
+      --ink: #151513;
+      --muted: #50504a;
+      --line: #c9c9c1;
+      --gutter: clamp(20px, 3.35vw, 64px);
+      --nav: 76px;
+      color-scheme: light;
+      font-family: 'Space Grotesk', sans-serif;
+      font-synthesis: none;
+      background: var(--paper);
+      color: var(--ink);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: auto; scroll-padding-top: 24px; }
+    body { margin: 0; -webkit-font-smoothing: antialiased; }
+    button, a { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+    button:disabled { cursor: default; }
+    button, h1, h2, h3, p { margin: 0; }
+    button { border: 0; padding: 0; background: none; }
+    ::selection { color: var(--paper); background: var(--ink); }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
+    :target { scroll-margin-top: 24px; }
+    .wrap { width: min(calc(100% - var(--gutter) * 2), 1728px); margin-inline: auto; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+    .skip-link { position: fixed; z-index: 20; top: 12px; left: 20px; padding: 12px 16px; background: var(--ink); color: var(--paper); transform: translateY(-150%); }
+    .skip-link:focus { transform: none; }
+    .site-header { position: absolute; inset: 0 0 auto; z-index: 2; height: var(--nav); }
+    .header-row { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px solid var(--line); }
+    .brand { font-size: 13px; font-weight: 600; letter-spacing: -.035em; display: inline-flex; align-items: center; min-height: 44px; }
+    .brand-dot { width: 6px; height: 6px; background: currentColor; border-radius: 50%; margin-right: 10px; }
+    .site-nav { display: flex; align-items: center; gap: 32px; font-size: 12px; }
+    .text-link { display: inline-flex; align-items: center; min-height: 36px; gap: 8px; position: relative; }
+    .text-link::after { content: ''; position: absolute; bottom: 6px; left: 0; width: 100%; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform 180ms ease; }
+    .text-link:hover::after, .text-link:focus-visible::after { transform: scaleX(1); }
+    .arrow { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; transition: transform 180ms ease; flex-shrink: 0; }
+    .text-link:hover .arrow { transform: translate(2px, -2px); }
+    .hero { height: 100svh; min-height: 456px; padding-top: var(--nav); display: grid; grid-template-rows: 1fr auto; }
+    .hero-stage { display: flex; align-items: center; justify-content: center; min-width: 0; padding-block: 32px; }
+    .wordmark { display: block; text-align: center; font-kerning: none; width: 100%; font-family: 'UnifrakturCook', serif; font-weight: 700; font-size: clamp(72px, 27vw, 480px); line-height: 1.2; letter-spacing: -.025em; white-space: nowrap; user-select: none; }
+    .hero-foot { display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: end; gap: 24px; padding-bottom: 32px; font-size: 12px; line-height: 1.5; }
+    .hero-foot > :nth-child(2) { text-align: center; }
+    .hero-controls { display: flex; align-items: center; justify-content: flex-end; gap: 28px; }
+    .down-arrow { transform: rotate(135deg); }
+    .text-link:hover .down-arrow { transform: rotate(135deg) translate(2px, -2px); }
+    .about { padding-block: 64px; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
+    .about-row { display: grid; grid-template-columns: 1fr 1.65fr .7fr; gap: 64px; align-items: start; }
+    .about h2 { font-size: clamp(24px, 2.2vw, 34px); font-weight: 500; letter-spacing: -.045em; line-height: 1.1; }
+    .about-copy { font-size: 14px; line-height: 1.75; max-width: 65ch; }
+    .about-note { display: flex; flex-direction: column; justify-content: space-between; min-height: 98px; font-size: 12px; line-height: 1.6; }
+    .events { padding-block: 88px 112px; }
+    .section-head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 56px; }
+    .section-head h2 { font-size: clamp(32px, 4vw, 58px); font-weight: 500; letter-spacing: -.055em; line-height: 1.05; }
+    .section-head p { justify-self: end; max-width: 36ch; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .event-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) 180px 168px; gap: 32px; padding-block: 32px 36px; border-top: 1px solid var(--line); }
+    .event-row:last-child { border-bottom: 1px solid var(--line); }
+    .event-index { font-size: 12px; padding-top: 5px; font-variant-numeric: tabular-nums; }
+    .event-title { font-size: clamp(22px, 2vw, 30px); line-height: 1.18; font-weight: 500; letter-spacing: -.045em; text-wrap: balance; }
+    .event-summary { margin-top: 12px; font-size: 13px; line-height: 1.65; color: var(--muted); max-width: 62ch; }
+    .event-location, .event-date { font-size: 13px; line-height: 1.6; padding-top: 3px; }
+    .event-date { font-variant-numeric: tabular-nums; }
+    .event-date time > span { display: block; }
+    .event-detail { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .event-map { margin-top: 8px; font-size: 12px; }
+    .event-status { display: block; margin-top: 13px; font-size: 12px; color: var(--muted); }
+    .empty-events { padding-block: 40px; border-block: 1px solid var(--line); font-size: 14px; line-height: 1.6; }
+    .site-footer { background: var(--ink); color: var(--paper); padding-block: 36px; }
+    .footer-row { display: flex; justify-content: space-between; align-items: end; gap: 32px; }
+    .footer-brand { font-family: 'UnifrakturCook', serif; font-weight: 700; font-size: 44px; letter-spacing: -.03em; line-height: 1.1; }
+    .footer-meta { margin-top: 12px; font-size: 12px; color: #bdbdb5; }
+    .footer-contact { text-align: right; font-size: 13px; line-height: 1.6; }
+    .footer-contact .text-link { margin-top: 4px; }
+    .site-footer :focus-visible { outline-color: var(--paper); }
+    @media (min-width: 1900px) { .wordmark { font-size: 480px; } }
+    @media (max-width: 1100px) {
+      .about-row { gap: 32px; grid-template-columns: 1fr 1.5fr; }
+      .about-note { grid-column: 2; min-height: auto; flex-direction: row; align-items: center; gap: 24px; margin-top: -12px; }
+      .event-row { grid-template-columns: 32px minmax(0, 1fr) 152px; gap: 24px; }
+      .event-location { grid-column: 2; grid-row: 2; padding-top: 0; display: flex; flex-wrap: wrap; align-items: center; column-gap: 14px; }
+      .event-location .event-detail, .event-map { margin-top: 0; }
+      .event-date { grid-column: 3; grid-row: 1; }
+      .hero-controls { gap: 16px; }
+    }
+    @media (max-width: 640px) {
+      :root { --nav: 64px; }
+      .site-nav { gap: 20px; }
+      .site-nav .contact-nav { display: none; }
+      .hero { min-height: 404px; }
+      .wordmark { font-size: 26vw; letter-spacing: -.03em; }
+      .hero-stage { padding-block: 24px; }
+      .hero-foot { grid-template-columns: 1fr auto; gap: 12px; padding-bottom: 24px; }
+      .hero-foot > :nth-child(2) { display: none; }
+      .hero-controls { gap: 18px; }
+      .hero-controls > a { display: none; }
+      .about { padding-block: 36px; }
+      .about-row { display: flex; flex-direction: column; gap: 24px; }
+      .about h2 br { display: none; }
+      .about-note { width: 100%; margin-top: 0; }
+      .about-note br { display: none; }
+      .about-note .text-link { flex-shrink: 0; }
+      .about-copy { font-size: 13px; }
+      .events { padding-block: 56px 64px; }
+      .section-head { grid-template-columns: 1fr; gap: 20px; margin-bottom: 36px; }
+      .section-head p { justify-self: start; max-width: 36ch; }
+      .event-row { grid-template-columns: 20px minmax(0, 1fr); gap: 16px; padding-block: 24px 28px; }
+      .event-title { font-size: 24px; }
+      .event-date { grid-column: 2; grid-row: 2; padding-top: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 12px; }
+      .event-date time { display: flex; gap: 8px; flex-wrap: wrap; }
+      .event-date .event-detail { margin-top: 0; }
+      .event-status { margin-top: 0; }
+      .event-location { grid-row: 3; column-gap: 10px; row-gap: 0; margin-top: -8px; }
+      .event-location .event-detail { display: none; }
+      .event-map { min-height: 32px; }
+      .footer-row { align-items: start; flex-direction: column; gap: 28px; }
+      .footer-contact { text-align: left; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: 0s !important; }
+    }
+    @media print { .hero { height: auto; min-height: 0; padding-block: 40px; } }
+  </style>
+</head>
+<body>
+  <!-- Static blackletter splash, compact about row, then events. -->
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Halftone Design Club, home"><span class="brand-dot" aria-hidden="true"></span>Halftone Design Club</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="text-link" href="#manifesto">About</a>
+        <a class="text-link" href="#upcoming">Events</a>
+        <a class="text-link contact-nav" href="mailto:hello@halftonenola.org">Get in touch <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="mainContent" tabindex="-1">
+    <section class="hero" id="top" aria-label="Halftone Design Club" data-enter="off">
+      <div class="wrap hero-stage">
+        <h1 class="wordmark">Halftone.</h1>
+      </div>
+      <div class="wrap hero-foot">
+        <p>New Orleans, Louisiana</p>
+        <p>Print · Digital · Code</p>
+        <div class="hero-controls">
+          <a class="text-link" href="#upcoming">See events <svg class="arrow down-arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="manifesto" aria-labelledby="aboutTitle">
+      <div class="wrap about-row">
+        <h2 id="aboutTitle">A design club.<br> New Orleans.</h2>
+        <p class="about-copy">Meet local designers, experiment across print, digital and code, and share what you’re working on. From first sketches to unfinished experiments, bring your experience, your questions and your curiosity.</p>
+        <div class="about-note"><p>Free &amp; open<br> to all levels.</p><a class="text-link" href="mailto:hello@halftonenola.org">Get in touch <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="events" id="upcoming" aria-labelledby="eventsTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="eventsTitle">Events in the works.</h2>
+          <p>Here’s what we’re planning. Dates, venues and collaborators are still being confirmed.</p>
+        </div>
+        <div id="eventsList"></div>
+        <noscript><p class="empty-events">We’re planning our first gatherings. <a class="text-link" href="mailto:hello@halftonenola.org">Email us for event details</a>.</p></noscript>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="contact">
+    <div class="wrap footer-row">
+      <div><p class="footer-brand">Halftone.</p><p class="footer-meta">Design Club · New Orleans</p></div>
+      <div class="footer-contact"><p>Have a space or an idea?</p><a class="text-link" href="mailto:hello@halftonenola.org">Get in touch <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></div>
+    </div>
+  </footer>
+  <script>
+    // Proposed event content from the existing site; dates and venues remain unconfirmed.
+    const eventsData = [
+      {
+        id: 0,
+        published: false,
+        startsAt: "2026-12-12T18:30:00-06:00",
+        spotsRemaining: null,
+        availabilityUpdatedAt: null,
+        date: "DEC 12 // 6:30 PM",
+        title: "Risoprint & generative shaders",
+        summary: "Explore the connection between animated halftone patterns and risograph printing, from creative code to soy ink on paper.",
+        venue: "Contemporary Arts Center",
+        neighborhood: "Warehouse District",
+        speaker: "Hosted with Bayou Press & Maya Linwood",
+        hoverPattern: "circles",
+      },
+      {
+        id: 1,
+        published: false,
+        startsAt: "2027-01-16T19:00:00-06:00",
+        spotsRemaining: null,
+        availabilityUpdatedAt: null,
+        date: "JAN 16 // 7:00 PM",
+        title: "Typography in the Crescent City",
+        summary: "Take a closer look at the city’s lettering, from street tiles and hand-painted signs to the possibilities of variable and moving type.",
+        venue: "Bywater Studio Space",
+        neighborhood: "Bywater",
+        speaker: "Talk by Devon Broussard (Type Foundry NOLA)",
+        hoverPattern: "diagLines",
+      },
+      {
+        id: 2,
+        published: false,
+        startsAt: "2027-02-20T19:30:00-06:00",
+        spotsRemaining: null,
+        availabilityUpdatedAt: null,
+        date: "FEB 20 // 7:30 PM",
+        title: "Creative coding & spatial audio",
+        summary: "See what happens when code meets rhythm. Explore sound-responsive projections and visual instruments inspired by New Orleans music.",
+        venue: "Marigny Sound Lab",
+        neighborhood: "Faubourg Marigny",
+        speaker: "Live Demo by K. Thibodeaux & Studio Z",
+        hoverPattern: "dots",
+      },
+      {
+        id: 3,
+        published: false,
+        startsAt: "2027-03-19T18:00:00-05:00",
+        spotsRemaining: null,
+        availabilityUpdatedAt: null,
+        date: "MAR 19 // 6:00 PM",
+        title: "Portfolio roulette & zine sprint",
+        summary: "Bring work in progress, trade thoughtful feedback, and try making a collaborative zine. A fresh pair of eyes can open up a new direction.",
+        venue: "Mid-City Foundry",
+        neighborhood: "Mid-City",
+        speaker: "Community Open Session",
+        hoverPattern: "cross",
+      }
+    ];
+    const eventTimeZone = 'America/Chicago';
+    const eventList = document.getElementById('eventsList');
+    const dateFormat = new Intl.DateTimeFormat('en-US', { timeZone: eventTimeZone, month: 'short', day: 'numeric', year: 'numeric' });
+    const timeFormat = new Intl.DateTimeFormat('en-US', { timeZone: eventTimeZone, hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+    const upcomingEvents = eventsData.filter(event => Date.parse(event.startsAt) + 6 * 60 * 60 * 1000 > Date.now()).sort((a, b) => Date.parse(a.startsAt) - Date.parse(b.startsAt));
+    upcomingEvents.forEach((event, index) => {
+      const row = document.createElement('article');
+      row.className = 'event-row';
+      row.id = 'event-' + event.id;
+      const mapUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent((event.published ? event.venue : event.neighborhood) + ', New Orleans, LA');
+      row.innerHTML = `
+        <span class="event-index" aria-hidden="true">${String(index + 1).padStart(2, '0')}</span>
+        <div><h3 class="event-title">${event.title}</h3><p class="event-summary">${event.summary}</p></div>
+        <div class="event-location"><p>${event.neighborhood}</p><p class="event-detail">${event.published ? event.venue : 'Venue to be confirmed'}</p><a class="text-link event-map" href="${mapUrl}" target="_blank" rel="noopener noreferrer" aria-label="See the area: ${event.neighborhood}, New Orleans (opens in a new tab)">See the area <svg class="arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a></div>
+        <div class="event-date"><time datetime="${event.startsAt}">${dateFormat.format(new Date(event.startsAt))}<span class="event-detail">${timeFormat.format(new Date(event.startsAt))}</span></time><span class="event-status">${event.published ? 'Confirmed' : 'Proposed date'}</span></div>`;
+      eventList.appendChild(row);
+    });
+    if (!upcomingEvents.length) eventList.innerHTML = '<p class="empty-events">New gatherings are being planned. <a class="text-link" href="mailto:hello@halftonenola.org">Email us for event details</a>.</p>';
+  </script>
+</body>
+</html>
